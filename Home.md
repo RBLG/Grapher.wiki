@@ -1,1 +1,9 @@
-Welcome to the Grapher wiki!
+# Documentation:
+
+## User:
+
+TODO
+
+## Dev: 
+
+TODO
